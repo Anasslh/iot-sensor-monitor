@@ -2,6 +2,9 @@
 .env
 arduino/mkr1010_sensors/secrets.h
 
+# Runtime data
+mcp-server/*.db
+
 # Python
 venv/
 __pycache__/
